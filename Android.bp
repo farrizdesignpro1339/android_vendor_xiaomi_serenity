@@ -8950,7 +8950,6 @@ cc_prebuilt_library_shared {
                 "libhardware",
                 "libkeymaster4support",
                 "android.hardware.security.keymint-V3-ndk",
-                "libkeymint",
                 "libkeymaster_messages",
                 "libc++",
                 "libc",
