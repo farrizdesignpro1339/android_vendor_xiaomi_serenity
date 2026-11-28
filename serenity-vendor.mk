@@ -16879,6 +16879,7 @@ PRODUCT_PACKAGES += \
     libbtl \
     libbtlvf \
     libbwl \
+    libc++_shared \
     libcamAE5.x \
     libcamAE6.x \
     libcamAF5.x \
