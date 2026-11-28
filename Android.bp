@@ -20927,24 +20927,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "android.hardware.drm-service.clearkey.xml",
-    owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.gatekeeper-service.trusty.xml",
-    owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.trusty.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "android.hardware.health-service.example.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/android.hardware.health-service.example.xml",
@@ -20966,15 +20948,6 @@ prebuilt_etc_xml {
     name: "android.hardware.security.keymint-service.unisoc.rust.trusty.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service.unisoc.rust.trusty.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.sensors-multihal.xml",
-    owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -21547,32 +21520,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "blkdiscard",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/blkdiscard",
-            ],
-            shared_libs: [
-                "libcrypto",
-                "liblog",
-                "libselinux",
-                "libz",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "bml_service",
     owner: "xiaomi",
     target: {
@@ -22056,34 +22003,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dumpsys",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/dumpsys",
-            ],
-            shared_libs: [
-                "libbase",
-                "libutils",
-                "liblog",
-                "libbinder",
-                "libbinderdebug",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "engpc",
     owner: "xiaomi",
     target: {
@@ -22173,58 +22092,6 @@ cc_prebuilt_binary {
                 "libbase",
                 "libcutils",
                 "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "getfattr",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/getfattr",
-            ],
-            shared_libs: [
-                "libcrypto",
-                "liblog",
-                "libselinux",
-                "libz",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "getopt",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/getopt",
-            ],
-            shared_libs: [
-                "libcrypto",
-                "liblog",
-                "libselinux",
-                "libz",
                 "libc",
                 "libm",
                 "libdl",
@@ -24178,32 +24045,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "rkp_factory_extraction_tool64",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/rkp_factory_extraction_tool64",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libcrypto",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "rpmbserver",
     owner: "xiaomi",
     target: {
@@ -24241,32 +24082,6 @@ cc_prebuilt_binary {
                 "liblog",
                 "libutils",
                 "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "setfattr",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/setfattr",
-            ],
-            shared_libs: [
-                "libcrypto",
-                "liblog",
-                "libselinux",
-                "libz",
                 "libc",
                 "libm",
                 "libdl",

@@ -17516,12 +17516,9 @@ PRODUCT_PACKAGES += \
     ai_engine-default.xml \
     android.hardware.biometrics.face-v4.xml \
     android.hardware.camera.provider.xml \
-    android.hardware.drm-service.clearkey.xml \
-    android.hardware.gatekeeper-service.trusty.xml \
     android.hardware.health-service.example.xml \
     android.hardware.ir-service.unisoc.xml \
     android.hardware.security.keymint-service.unisoc.rust.trusty.xml \
-    android.hardware.sensors-multihal.xml \
     android.hardware.unisoc-thermal-service.xml \
     android.hardware.usb-service.unisoc.xml \
     bluetooth-service-default.xml \
@@ -17568,7 +17565,6 @@ PRODUCT_PACKAGES += \
     beerocks_cli \
     beerocks_controller \
     beerocks_fronthaul \
-    blkdiscard \
     bml_service \
     boardid_bin \
     boringssl_self_test64 \
@@ -17586,13 +17582,10 @@ PRODUCT_PACKAGES += \
     cplogctl \
     dcxsrv \
     dpc \
-    dumpsys \
     engpc \
     engpcctl \
     fm_tools \
     fsiocontrol \
-    getfattr \
-    getopt \
     gpsd \
     halo_control \
     android.hardware.biometrics.fingerprint-service \
@@ -17658,10 +17651,8 @@ PRODUCT_PACKAGES += \
     tops \
     nvmerge \
     refnotify \
-    rkp_factory_extraction_tool64 \
     rpmbserver \
     sensortest \
-    setfattr \
     slogmodem_vendor \
     splpath_util \
     sprdsocketproxyd \
