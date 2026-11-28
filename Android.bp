@@ -41,30 +41,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "arm.graphics-V5-ndk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/arm.graphics-V5-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "audioclient-types-aidl-cpp",
     owner: "xiaomi",
     strip: {
@@ -540,43 +516,6 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/egl/libGLES_mali.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.allocator-V2-ndk",
-                "libbinder_ndk",
-                "liblog",
-                "libbase",
-                "libnativewindow",
-                "libutils",
-                "libsync",
-                "libhidlbase",
-                "libgralloctypes",
-                "libcutils",
-                "libhardware",
-                "libdmabufheap",
-                "libz",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "egl",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libGLES_mali",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
                 "proprietary/vendor/lib64/egl/qogirl6/libGLES_mali.so",
             ],
             shared_libs: [
@@ -780,40 +719,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "enhance.unisoc",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/enhance.unisoc.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libtinyxml2",
-                "libhardware",
-                "libcutils",
-                "libWhite_point_shift_1",
-                "libomx_cabc_sw_sprd_1",
-                "lib_game_dci",
-                "vendor.sprd.hardware.enhance-V4-ndk",
-                "libbinder",
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "fingerprint.goodix.default",
     owner: "xiaomi",
     strip: {
@@ -996,45 +901,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "mapper.arm",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/mapper.arm.so",
-            ],
-            shared_libs: [
-                "libdmabufheap",
-                "libnativewindow",
-                "arm.graphics-V5-ndk",
-                "libhidlbase",
-                "libdrm",
-                "android.hardware.graphics.mapper@4.0",
-                "libgralloctypes",
-                "libutils",
-                "libsync",
-                "libcutils",
-                "libhardware",
-                "android.hardware.graphics.common@1.2",
-                "liblog",
-                "libbase",
-                "android.hardware.graphics.common-V7-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -1421,31 +1287,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vulkan.mali",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vulkan.mali.so",
-            ],
-            shared_libs: [
-                "libGLES_mali",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "lib3axmltobin",
     owner: "xiaomi",
     strip: {
@@ -1759,56 +1600,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libhardware",
                 "libsync",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libPixelBoostEngine",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libPixelBoostEngine.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "libutilscallstack",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libPssService",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libPssService.so",
-            ],
-            shared_libs: [
-                "libpssapi_l6",
                 "libc++",
                 "libc",
                 "libm",
@@ -4509,45 +4300,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcamdrv_platform",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcamdrv_platform.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libcamlog",
-                "libui",
-                "libxml2",
-                "libyuv",
-                "libcammem",
-                "libicaputils",
-                "libcamppm",
-                "libcamera_metadata",
-                "libsprdrawsizeradapter",
-                "libtrusty",
-                "libcambuffermgr",
-                "libThread",
-                "libminicam",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libcamdvfs",
     owner: "xiaomi",
     strip: {
@@ -4566,35 +4318,6 @@ cc_prebuilt_library_shared {
                 "libcamconfigmgr",
                 "libcamps",
                 "libcamdvfs_platform",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcamdvfs_platform",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcamdvfs_platform.so",
-            ],
-            shared_libs: [
-                "libcamlog",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libcamconfigmgr",
-                "libcamps",
                 "libc++",
                 "libc",
                 "libm",
@@ -5318,34 +5041,6 @@ cc_prebuilt_library_shared {
                 "libcampmloader",
                 "libsensor_its",
                 "libcamsensor_platform",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcamsensor_platform",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcamsensor_platform.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libcamlog",
-                "libThread",
                 "libc++",
                 "libc",
                 "libm",
@@ -6166,32 +5861,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgpudataproducer",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgpudataproducer.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libdmabufheap",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libgralloc_unisoc",
     owner: "xiaomi",
     strip: {
@@ -6207,37 +5876,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libbase",
                 "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libgralloc_unisoc_utils",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgralloc_unisoc_utils.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "libbase",
-                "libion",
-                "libsync",
-                "libgralloctypes",
                 "libc++",
                 "libc",
                 "libm",
@@ -6308,45 +5946,6 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbase",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libhwapi_sdk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libhwapi_sdk.so",
-            ],
-            shared_libs: [
-                "libcamdrv",
-                "libmemmapper",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libcamlog",
-                "libcambuffermgr",
-                "libui",
-                "libcammem",
-                "libcamps",
-                "liblwpcommon",
-                "libpssPM",
-                "libpssapi",
-                "libicaputils",
-                "libcamimumgr",
-                "libsceneswitch",
                 "libc++",
                 "libc",
                 "libm",
@@ -7145,56 +6744,6 @@ cc_prebuilt_library_shared {
                 "libcambuffermgr",
                 "libcamdrv_platform",
                 "libipsminicam",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libips_node",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libips_node.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libui",
-                "libyuv",
-                "libcamdrv",
-                "libcambuffermgr",
-                "liblwpcommon",
-                "liblwpofflinehwnodes",
-                "libThread",
-                "libpssapi",
-                "libcamlog",
-                "libStream",
-                "libcamps",
-                "libsprd_psswitcher",
-                "liblwptrigger",
-                "libcamera_metadata",
-                "libips_buffer_info",
-                "libparserrequest",
-                "libipe_dvfs",
-                "libcamppm",
-                "libhwapi_sdk",
-                "libiengine",
-                "libieutils",
-                "libicaputils",
-                "libtriggermap",
-                "libsceneswitch",
-                "libc++",
                 "libc",
                 "libm",
                 "libdl",
@@ -8556,57 +8105,6 @@ cc_prebuilt_library_shared {
                 "libSprdSAT",
                 "libtriggermap",
                 "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "liblwpswnodes_3a",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/liblwpswnodes_3a.so",
-            ],
-            shared_libs: [
-                "libcamlog",
-                "libxml2",
-                "libcamera_metadata",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "liblwpcommon",
-                "libui",
-                "libhardware",
-                "libyuv",
-                "libc++",
-                "libcampm_isp2.7_l6",
-                "libpss_isp2v7_l6",
-                "libiss",
-                "libcambr_isp2.7",
-                "libpssPM_l6",
-                "libicaputils",
-                "libcamconfigmgr",
-                "libcamps",
-                "libcamppm",
-                "libsprd_psswitcher",
-                "libThread",
-                "libcamsensor",
-                "libpssPlatform",
-                "libcamdebuginfo",
-                "libpssapi",
-                "libcamimumgr",
-                "libtriggermap",
-                "libsceneswitch",
                 "libc",
                 "libm",
                 "libdl",
@@ -10431,34 +9929,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libpssPM",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libpssPM.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libpssPM_l6",
-                "libcampss_ext.custom",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libpssPM_l5pro",
     owner: "xiaomi",
     strip: {
@@ -10723,30 +10193,6 @@ cc_prebuilt_library_shared {
                 "libicaputils",
                 "libcamps",
                 "libsceneswitch",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libpss_isp2v7",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libpss_isp2v7.so",
-            ],
-            shared_libs: [
-                "libpss_isp2v7_l6",
                 "libc++",
                 "libc",
                 "libm",
@@ -12446,35 +11892,6 @@ cc_prebuilt_library_shared {
                 "libcamsensor",
                 "liblog",
                 "libxml2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsensor_its",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libsensor_its.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libcamlog",
-                "libThread",
-                "libcampmloader",
                 "libc++",
                 "libc",
                 "libm",
@@ -16319,35 +15736,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libunnengine",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libunnengine.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libtensorflowlite_c_gpu",
-                "libcammem",
-                "libMNN",
-                "libMNN_CL",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libutilsparser",
     owner: "xiaomi",
     strip: {
@@ -17098,32 +16486,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libvdspservice",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libvdspservice.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libvdspservice_sdk",
     owner: "xiaomi",
     strip: {
@@ -17559,42 +16921,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "mali_opencl",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/mali_opencl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libdmabufheap",
-                "libz",
-                "android.hardware.graphics.allocator-V2-ndk",
-                "libbinder_ndk",
-                "libnativewindow",
-                "libutils",
-                "libhidlbase",
-                "libgralloctypes",
-                "libcutils",
-                "libhardware",
-                "libsync",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libclearkeycasplugin",
     owner: "xiaomi",
     strip: {
@@ -17725,33 +17051,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libhardware",
                 "libhardware_legacy",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "npidevice",
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "autotestnfc",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/npidevice/autotestnfc.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libhardware",
                 "libc++",
                 "libc",
                 "libm",
@@ -21580,24 +20879,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc {
-    name: "Android.mk",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/Android.mk",
-    filename_from_src: true,
-    sub_dir: "camera/3rdpool/jg_bokeh/bokeh_cap/bin",
-    device_specific: true,
-}
-
-prebuilt_etc {
-    name: "intsense_config_singlebokeh.bin",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/intsense_config_singlebokeh.bin",
-    filename_from_src: true,
-    sub_dir: "camera/3rdpool/jg_bokeh/bokeh_cap/bin",
-    device_specific: true,
-}
-
-prebuilt_etc {
     name: "jg_bokeh_cap_bin-timestamp",
     owner: "xiaomi",
     src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/jg_bokeh_cap_bin-timestamp",
@@ -21607,65 +20888,11 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "Android.mk",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/Android.mk",
-    filename_from_src: true,
-    sub_dir: "camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin",
-    device_specific: true,
-}
-
-prebuilt_etc {
-    name: "intsense_config_singlebokeh.bin",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/intsense_config_singlebokeh.bin",
-    filename_from_src: true,
-    sub_dir: "camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin",
-    device_specific: true,
-}
-
-prebuilt_etc {
-    name: "intsense_config_singlebokeh_13M.bin",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/intsense_config_singlebokeh_13M.bin",
-    filename_from_src: true,
-    sub_dir: "camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin",
-    device_specific: true,
-}
-
-prebuilt_etc {
     name: "jg_bokeh_cap_rear_bin-timestamp",
     owner: "xiaomi",
     src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/jg_bokeh_cap_rear_bin-timestamp",
     filename_from_src: true,
     sub_dir: "camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin",
-    device_specific: true,
-}
-
-prebuilt_etc {
-    name: "Android.mk",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/Android.mk",
-    filename_from_src: true,
-    sub_dir: "camera/3rdpool/jg_bokeh/bokeh_pre/bin",
-    device_specific: true,
-}
-
-prebuilt_etc {
-    name: "intsense_config_singlebokeh.bin",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/intsense_config_singlebokeh.bin",
-    filename_from_src: true,
-    sub_dir: "camera/3rdpool/jg_bokeh/bokeh_pre/bin",
-    device_specific: true,
-}
-
-prebuilt_etc {
-    name: "intsense_config_singlebokeh_13M.bin",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/intsense_config_singlebokeh_13M.bin",
-    filename_from_src: true,
-    sub_dir: "camera/3rdpool/jg_bokeh/bokeh_pre/bin",
     device_specific: true,
 }
 
@@ -22863,38 +22090,6 @@ cc_prebuilt_binary {
                 "liblog",
                 "libcutils",
                 "libtrusty",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.graphics.allocator-service",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.graphics.allocator-service",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.2",
-                "libbase",
-                "liblog",
-                "libutils",
-                "libbinder_ndk",
-                "android.hardware.graphics.allocator-V2-ndk",
-                "android.hardware.graphics.allocator-V2-arm",
-                "android.hardware.graphics.common-V7-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -24127,32 +23322,6 @@ cc_prebuilt_binary {
                 "libhardware",
                 "libsprdaudiohalv7",
                 "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "nvmerge",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/nvmerge",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libc++",
-                "libc",
                 "libm",
                 "libdl",
             ],
@@ -25487,4 +24656,172 @@ cc_prebuilt_binary {
         none: true,
     },
     soc_specific: true,
+}
+
+install_symlink {
+    name: "vendor_bin_hw_android_hardware_graphics_allocator-service",
+    soc_specific: true,
+    installed_location: "bin/hw/android.hardware.graphics.allocator-service",
+    symlink_target: "/vendor/bin/hw/qogirl6/android.hardware.graphics.allocator-service",
+}
+
+install_symlink {
+    name: "vendor_bin_nvmerge",
+    soc_specific: true,
+    installed_location: "bin/nvmerge",
+    symlink_target: "/vendor/bin/qogirl6/nvmerge",
+}
+
+install_symlink {
+    name: "vendor_lib64_egl_libGLES_mali_so",
+    soc_specific: true,
+    installed_location: "lib64/egl/libGLES_mali.so",
+    symlink_target: "/vendor/lib64/egl/qogirl6/libGLES_mali.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_hw_enhance_unisoc_so",
+    soc_specific: true,
+    installed_location: "lib64/hw/enhance.unisoc.so",
+    symlink_target: "/vendor/lib64/hw/qogirl6/enhance.unisoc.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_hw_mapper_arm_so",
+    soc_specific: true,
+    installed_location: "lib64/hw/mapper.arm.so",
+    symlink_target: "/vendor/lib64/hw/qogirl6/mapper.arm.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_hw_vulkan_mali_so",
+    soc_specific: true,
+    installed_location: "lib64/hw/vulkan.mali.so",
+    symlink_target: "/vendor/lib64/hw/qogirl6/vulkan.mali.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_npidevice_autotestnfc_so",
+    soc_specific: true,
+    installed_location: "lib64/npidevice/autotestnfc.so",
+    symlink_target: "/vendor/lib64/npidevice/qogirl6/autotestnfc.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_arm_graphics-V5-ndk_so",
+    soc_specific: true,
+    installed_location: "lib64/arm.graphics-V5-ndk.so",
+    symlink_target: "/vendor/lib64/qogirl6/arm.graphics-V5-ndk.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libPixelBoostEngine_so",
+    soc_specific: true,
+    installed_location: "lib64/libPixelBoostEngine.so",
+    symlink_target: "/vendor/lib64/qogirl6/libPixelBoostEngine.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libPssService_so",
+    soc_specific: true,
+    installed_location: "lib64/libPssService.so",
+    symlink_target: "/vendor/lib64/qogirl6/libPssService.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libcamdrv_platform_so",
+    soc_specific: true,
+    installed_location: "lib64/libcamdrv_platform.so",
+    symlink_target: "/vendor/lib64/qogirl6/libcamdrv_platform.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libcamdvfs_platform_so",
+    soc_specific: true,
+    installed_location: "lib64/libcamdvfs_platform.so",
+    symlink_target: "/vendor/lib64/qogirl6/libcamdvfs_platform.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libcamsensor_platform_so",
+    soc_specific: true,
+    installed_location: "lib64/libcamsensor_platform.so",
+    symlink_target: "/vendor/lib64/qogirl6/libcamsensor_platform.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libgpudataproducer_so",
+    soc_specific: true,
+    installed_location: "lib64/libgpudataproducer.so",
+    symlink_target: "/vendor/lib64/qogirl6/libgpudataproducer.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libgralloc_unisoc_utils_so",
+    soc_specific: true,
+    installed_location: "lib64/libgralloc_unisoc_utils.so",
+    symlink_target: "/vendor/lib64/qogirl6/libgralloc_unisoc_utils.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libhwapi_sdk_so",
+    soc_specific: true,
+    installed_location: "lib64/libhwapi_sdk.so",
+    symlink_target: "/vendor/lib64/qogirl6/libhwapi_sdk.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libips_node_so",
+    soc_specific: true,
+    installed_location: "lib64/libips_node.so",
+    symlink_target: "/vendor/lib64/qogirl6/libips_node.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_liblwpswnodes_3a_so",
+    soc_specific: true,
+    installed_location: "lib64/liblwpswnodes_3a.so",
+    symlink_target: "/vendor/lib64/qogirl6/liblwpswnodes_3a.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libpssPM_so",
+    soc_specific: true,
+    installed_location: "lib64/libpssPM.so",
+    symlink_target: "/vendor/lib64/qogirl6/libpssPM.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libpss_isp2v7_so",
+    soc_specific: true,
+    installed_location: "lib64/libpss_isp2v7.so",
+    symlink_target: "/vendor/lib64/qogirl6/libpss_isp2v7.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libsensor_its_so",
+    soc_specific: true,
+    installed_location: "lib64/libsensor_its.so",
+    symlink_target: "/vendor/lib64/qogirl6/libsensor_its.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libunnengine_so",
+    soc_specific: true,
+    installed_location: "lib64/libunnengine.so",
+    symlink_target: "/vendor/lib64/qogirl6/libunnengine.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_libvdspservice_so",
+    soc_specific: true,
+    installed_location: "lib64/libvdspservice.so",
+    symlink_target: "/vendor/lib64/qogirl6/libvdspservice.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_mali_opencl_so",
+    soc_specific: true,
+    installed_location: "lib64/mali_opencl.so",
+    symlink_target: "/vendor/lib64/qogirl6/mali_opencl.so",
 }

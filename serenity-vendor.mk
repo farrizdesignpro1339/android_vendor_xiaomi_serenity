@@ -177,16 +177,24 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/icontrolnode/xml/icontrolnode_xml-timestamp:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/icontrolnode/xml/icontrolnode_xml-timestamp \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/icontrolnode/xml/sceneDetection.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/icontrolnode/xml/sceneDetection.xml \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/icontrolnode/xml/xiaomiSceneDetection.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/icontrolnode/xml/xiaomiSceneDetection.xml \
+    vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/Android.mk:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/Android.mk \
+    vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/intsense_config_singlebokeh.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap/bin/intsense_config_singlebokeh.bin \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/Android.mk:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/Android.mk \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/jg_bokeh_cap_model-timestamp:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/jg_bokeh_cap_model-timestamp \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/sg_cap_cache:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/sg_cap_cache \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/sg_cap_model:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/sg_cap_model \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/sg_cap_policy:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap/model/sg_cap_policy \
+    vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/Android.mk:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/Android.mk \
+    vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/intsense_config_singlebokeh.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/intsense_config_singlebokeh.bin \
+    vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/intsense_config_singlebokeh_13M.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/bin/intsense_config_singlebokeh_13M.bin \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/Android.mk:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/Android.mk \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/capture_cache:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/capture_cache \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/capture_model:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/capture_model \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/capture_policy:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/capture_policy \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/jg_bokeh_cap_rear_model-timestamp:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_cap_rear/model/jg_bokeh_cap_rear_model-timestamp \
+    vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/Android.mk:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/Android.mk \
+    vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/intsense_config_singlebokeh.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/intsense_config_singlebokeh.bin \
+    vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/intsense_config_singlebokeh_13M.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_pre/bin/intsense_config_singlebokeh_13M.bin \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/Android.mk:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/Android.mk \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/jg_bokeh_pre_model-timestamp:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/jg_bokeh_pre_model-timestamp \
     vendor/xiaomi/serenity/proprietary/odm/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/sg_pre_model:$(TARGET_COPY_OUT_ODM)/etc/camera/3rdpool/jg_bokeh/bokeh_pre/model/sg_pre_model \
@@ -16747,7 +16755,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio-impl \
-    arm.graphics-V5-ndk \
     audioclient-types-aidl-cpp \
     btaudio_offload_if \
     btaudio_offload_if_v2 \
@@ -16761,13 +16768,11 @@ PRODUCT_PACKAGES += \
     camera.device@3.6-external-impl-sprd \
     cplog_common \
     libGLES_mali \
-    libGLES_mali \
     framework-permission-aidl-cpp \
     audio.primary.default \
     audio.primary.unisoc \
     camera.unisoc \
     dpu.unisoc \
-    enhance.unisoc \
     fingerprint.goodix.default \
     fingerprint.silead.default \
     gps.default \
@@ -16775,7 +16780,6 @@ PRODUCT_PACKAGES += \
     gsp.unisoc \
     libsixth_core_v2 \
     local_time.default \
-    mapper.arm \
     power.default \
     android.hardware.graphics.allocator-V2-arm \
     enhance.unisoc \
@@ -16788,7 +16792,6 @@ PRODUCT_PACKAGES += \
     vendor.sprd.hardware.trusty-impl \
     vibrator.default \
     vulkan.ignisRender \
-    vulkan.mali \
     lib3axmltobin \
     libAI_ECNR_call \
     libDefog \
@@ -16801,8 +16804,6 @@ PRODUCT_PACKAGES += \
     libMNN_CL \
     libMiVideoFilter \
     libOpenCL \
-    libPixelBoostEngine \
-    libPssService \
     libRawOrb \
     libSkinSegment \
     libSkinSegment2 \
@@ -16903,9 +16904,7 @@ PRODUCT_PACKAGES += \
     libcamdebuginfo \
     libcamdfa \
     libcamdrv \
-    libcamdrv_platform \
     libcamdvfs \
-    libcamdvfs_platform \
     libcamera2ndk_vendor \
     libcamevent \
     libcamfacebeauty \
@@ -16929,7 +16928,6 @@ PRODUCT_PACKAGES += \
     libcamps \
     libcampss_ext.custom \
     libcamsensor \
-    libcamsensor_platform \
     libclawagent \
     libcplog \
     libcppbor \
@@ -16961,13 +16959,10 @@ PRODUCT_PACKAGES += \
     libgnssdr_w6e \
     libgoodixfingerprint \
     libgoogle_xnnpack \
-    libgpudataproducer \
     libgralloc_unisoc \
-    libgralloc_unisoc_utils \
     libgyrostab \
     libhdr \
     libhidparser_sensor \
-    libhwapi_sdk \
     libicaputils \
     libidispatch \
     libiedrvadapt \
@@ -16991,7 +16986,6 @@ PRODUCT_PACKAGES += \
     libips_interface_impl \
     libips_lwpinfoconvert \
     libips_minicamera \
-    libips_node \
     libips_parser \
     libips_policy \
     libips_request \
@@ -17029,7 +17023,6 @@ PRODUCT_PACKAGES += \
     liblwpofflinehwnodes \
     liblwpswnodes.dummy \
     liblwpswnodes \
-    liblwpswnodes_3a \
     liblwpswnodes_platform \
     liblwptrigger \
     libmapfcommon \
@@ -17092,7 +17085,6 @@ PRODUCT_PACKAGES += \
     libpostprocinterface \
     libpowerhal_cli \
     libprplmesh_hostapd \
-    libpssPM \
     libpssPM_l5pro \
     libpssPM_l6 \
     libpssPM_l8 \
@@ -17101,7 +17093,6 @@ PRODUCT_PACKAGES += \
     libpssPM_n6p \
     libpssPM_s6 \
     libpssPlatform \
-    libpss_isp2v7 \
     libpss_isp2v7_l5pro \
     libpss_isp2v7_l6 \
     libpss_isp2v7_l8 \
@@ -17147,7 +17138,6 @@ PRODUCT_PACKAGES += \
     libsensor_imx766 \
     libsensor_imx882 \
     libsensor_ipg \
-    libsensor_its \
     libsensor_ov08a10_back \
     libsensor_ov08a10_back_sunny \
     libsensor_ov13b10 \
@@ -17291,7 +17281,6 @@ PRODUCT_PACKAGES += \
     libunisocvocalenh \
     libunnacc \
     libunnacc_vdsp_adapter \
-    libunnengine \
     libutilsparser \
     libvcm_ak7316 \
     libvcm_aw86016 \
@@ -17318,7 +17307,6 @@ PRODUCT_PACKAGES += \
     libvcm_lc898219 \
     libvcm_lc898229 \
     libvcm_zc524 \
-    libvdspservice \
     libvdspservice_sdk \
     libvendor.xiaomi.hardware.fx.tunnel \
     libvibratorutils \
@@ -17334,13 +17322,11 @@ PRODUCT_PACKAGES += \
     libcamNZ \
     libcamPP \
     libcamSFBSP \
-    mali_opencl \
     libclearkeycasplugin \
     libdrmclearkeyplugin \
     PQTune.unisoc \
     autotestfinger \
     autotestfm \
-    autotestnfc \
     autotestsim \
     autotesttcard \
     autotestwifi \
@@ -17520,16 +17506,8 @@ PRODUCT_PACKAGES += \
     manifest_serenity_P_GL.xml \
     manifest_serenity_P_IN.xml \
     manifest_serenity_P_IN_rf.xml \
-    Android.mk \
-    intsense_config_singlebokeh.bin \
     jg_bokeh_cap_bin-timestamp \
-    Android.mk \
-    intsense_config_singlebokeh.bin \
-    intsense_config_singlebokeh_13M.bin \
     jg_bokeh_cap_rear_bin-timestamp \
-    Android.mk \
-    intsense_config_singlebokeh.bin \
-    intsense_config_singlebokeh_13M.bin \
     jg_bokeh_pre_bin-timestamp \
     IpeServiceClientTest \
     acc_test_bench \
@@ -17572,7 +17550,6 @@ PRODUCT_PACKAGES += \
     android.hardware.drm-service-lazy.clearkey \
     android.hardware.gatekeeper-service.nonsecure \
     android.hardware.gatekeeper-service.trusty \
-    android.hardware.graphics.allocator-service \
     android.hardware.graphics.composer3-service \
     android.hardware.health-service.example \
     android.hardware.ir-service.unisoc \
@@ -17612,7 +17589,6 @@ PRODUCT_PACKAGES += \
     nna_demo \
     npi_client \
     npi_server \
-    nvmerge \
     path_manager \
     phasecheckserver \
     fix_cpu_freq \
@@ -17665,3 +17641,29 @@ PRODUCT_PACKAGES += \
     yloglite \
     yloglitectl \
     yloglitekat
+
+PRODUCT_PACKAGES += \
+    vendor_bin_hw_android_hardware_graphics_allocator-service \
+    vendor_bin_nvmerge \
+    vendor_lib64_egl_libGLES_mali_so \
+    vendor_lib64_hw_enhance_unisoc_so \
+    vendor_lib64_hw_mapper_arm_so \
+    vendor_lib64_hw_vulkan_mali_so \
+    vendor_lib64_npidevice_autotestnfc_so \
+    vendor_lib64_arm_graphics-V5-ndk_so \
+    vendor_lib64_libPixelBoostEngine_so \
+    vendor_lib64_libPssService_so \
+    vendor_lib64_libcamdrv_platform_so \
+    vendor_lib64_libcamdvfs_platform_so \
+    vendor_lib64_libcamsensor_platform_so \
+    vendor_lib64_libgpudataproducer_so \
+    vendor_lib64_libgralloc_unisoc_utils_so \
+    vendor_lib64_libhwapi_sdk_so \
+    vendor_lib64_libips_node_so \
+    vendor_lib64_liblwpswnodes_3a_so \
+    vendor_lib64_libpssPM_so \
+    vendor_lib64_libpss_isp2v7_so \
+    vendor_lib64_libsensor_its_so \
+    vendor_lib64_libunnengine_so \
+    vendor_lib64_libvdspservice_so \
+    vendor_lib64_mali_opencl_so
