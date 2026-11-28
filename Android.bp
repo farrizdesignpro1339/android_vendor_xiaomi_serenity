@@ -20464,6 +20464,414 @@ android_app_import {
     product_specific: true,
 }
 
+prebuilt_overlay {
+    name: "BluetoothLegacyOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/BluetoothLegacyOverlay.apk",
+    filename: "BluetoothLegacyOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "BluetoothOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/BluetoothOverlay.apk",
+    filename: "BluetoothOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "DataOnlyOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/DataOnlyOverlay.apk",
+    filename: "DataOnlyOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "DataOnlySingleSimOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/DataOnlySingleSimOverlay.apk",
+    filename: "DataOnlySingleSimOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "DualSimOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/DualSimOverlay.apk",
+    filename: "DualSimOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "MultiuserOverlays",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/MultiuserOverlays.apk",
+    filename: "MultiuserOverlays.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "NetworkStackOverlayGo",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/NetworkStackOverlayGo.apk",
+    filename: "NetworkStackOverlayGo.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "NetworkStackOverlayGsi",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/NetworkStackOverlayGsi.apk",
+    filename: "NetworkStackOverlayGsi.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "SettingsProviderOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/SettingsProviderOverlay.apk",
+    filename: "SettingsProviderOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "SystemUIOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/SystemUIOverlay.apk",
+    filename: "SystemUIOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "TetheringConfigOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/TetheringConfigOverlay.apk",
+    filename: "TetheringConfigOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "TetheringConfigOverlayGo",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/TetheringConfigOverlayGo.apk",
+    filename: "TetheringConfigOverlayGo.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "TetheringConfigOverlayGsi",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/TetheringConfigOverlayGsi.apk",
+    filename: "TetheringConfigOverlayGsi.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "UnisocConnectivityOverlayGo",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/UnisocConnectivityOverlayGo.apk",
+    filename: "UnisocConnectivityOverlayGo.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "UnisocConnectivityOverlayGsi",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/UnisocConnectivityOverlayGsi.apk",
+    filename: "UnisocConnectivityOverlayGsi.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiAXDLOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiAXDLOverlay.apk",
+    filename: "WifiAXDLOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiAXDLOverlayGoogle",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiAXDLOverlayGoogle.apk",
+    filename: "WifiAXDLOverlayGoogle.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiAXEOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiAXEOverlay.apk",
+    filename: "WifiAXEOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiAXEOverlayGoogle",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiAXEOverlayGoogle.apk",
+    filename: "WifiAXEOverlayGoogle.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiDisplayUnavailableOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiDisplayUnavailableOverlay.apk",
+    filename: "WifiDisplayUnavailableOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiOnlyOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiOnlyOverlay.apk",
+    filename: "WifiOnlyOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiOnlySettingsOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiOnlySettingsOverlay.apk",
+    filename: "WifiOnlySettingsOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiOverlay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiOverlay.apk",
+    filename: "WifiOverlay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "WifiOverlayGoogle",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/WifiOverlayGoogle.apk",
+    filename: "WifiOverlayGoogle.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_colordisplay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_colordisplay.apk",
+    filename: "unisoc_overlay_colordisplay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_core",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_core.apk",
+    filename: "unisoc_overlay_core.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_core_go",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_core_go.apk",
+    filename: "unisoc_overlay_core_go.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_core_max_cached_processed_16",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_core_max_cached_processed_16.apk",
+    filename: "unisoc_overlay_core_max_cached_processed_16.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_core_navbar",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_core_navbar.apk",
+    filename: "unisoc_overlay_core_navbar.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_core_pinner_service",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_core_pinner_service.apk",
+    filename: "unisoc_overlay_core_pinner_service.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_core_pinner_service_qogirl6",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_core_pinner_service_qogirl6.apk",
+    filename: "unisoc_overlay_core_pinner_service_qogirl6.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_core_wifi_display",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_core_wifi_display.apk",
+    filename: "unisoc_overlay_core_wifi_display.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_display_doze",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_display_doze.apk",
+    filename: "unisoc_overlay_display_doze.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_display_thermal_refreshratepolicy",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_display_thermal_refreshratepolicy.apk",
+    filename: "unisoc_overlay_display_thermal_refreshratepolicy.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_display_vrr",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_display_vrr.apk",
+    filename: "unisoc_overlay_display_vrr.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_phone",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_phone.apk",
+    filename: "unisoc_overlay_phone.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_phone_core",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_phone_core.apk",
+    filename: "unisoc_overlay_phone_core.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_phone_hac",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_phone_hac.apk",
+    filename: "unisoc_overlay_phone_hac.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_power_cpuT606",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_power_cpuT606.apk",
+    filename: "unisoc_overlay_power_cpuT606.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_power_cpuT616",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_power_cpuT616.apk",
+    filename: "unisoc_overlay_power_cpuT616.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_power_qogirl6",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_power_qogirl6.apk",
+    filename: "unisoc_overlay_power_qogirl6.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_uwb_bt_l6",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_uwb_bt_l6.apk",
+    filename: "unisoc_overlay_uwb_bt_l6.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_uwb_bt_m2",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_uwb_bt_m2.apk",
+    filename: "unisoc_overlay_uwb_bt_m2.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_uwb_bt_m3",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_uwb_bt_m3.apk",
+    filename: "unisoc_overlay_uwb_bt_m3.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_uwb_bt_m3le",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_uwb_bt_m3le.apk",
+    filename: "unisoc_overlay_uwb_bt_m3le.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_uwb_bt_m3lite",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_uwb_bt_m3lite.apk",
+    filename: "unisoc_overlay_uwb_bt_m3lite.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_uwb_bt_m3lite_Integ",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_uwb_bt_m3lite_Integ.apk",
+    filename: "unisoc_overlay_uwb_bt_m3lite_Integ.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_overlay_uwb_bt_m3lite_Inter",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_overlay_uwb_bt_m3lite_Inter.apk",
+    filename: "unisoc_overlay_uwb_bt_m3lite_Inter.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_res_overlay_colordisplay",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_res_overlay_colordisplay.apk",
+    filename: "unisoc_res_overlay_colordisplay.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_res_overlay_power_qogirl6",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_res_overlay_power_qogirl6.apk",
+    filename: "unisoc_res_overlay_power_qogirl6.apk",
+    soc_specific: true,
+}
+
+prebuilt_overlay {
+    name: "unisoc_res_overlay_workduration",
+    owner: "xiaomi",
+    src: "proprietary/vendor/overlay/unisoc_res_overlay_workduration.apk",
+    filename: "unisoc_res_overlay_workduration.apk",
+    soc_specific: true,
+}
+
 dex_import {
     name: "androidx.camera.extensions.impl",
     owner: "xiaomi",

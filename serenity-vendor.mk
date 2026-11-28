@@ -17460,6 +17460,57 @@ PRODUCT_PACKAGES += \
     GFTest \
     factoryTest \
     ims \
+    BluetoothLegacyOverlay \
+    BluetoothOverlay \
+    DataOnlyOverlay \
+    DataOnlySingleSimOverlay \
+    DualSimOverlay \
+    MultiuserOverlays \
+    NetworkStackOverlayGo \
+    NetworkStackOverlayGsi \
+    SettingsProviderOverlay \
+    SystemUIOverlay \
+    TetheringConfigOverlay \
+    TetheringConfigOverlayGo \
+    TetheringConfigOverlayGsi \
+    UnisocConnectivityOverlayGo \
+    UnisocConnectivityOverlayGsi \
+    WifiAXDLOverlay \
+    WifiAXDLOverlayGoogle \
+    WifiAXEOverlay \
+    WifiAXEOverlayGoogle \
+    WifiDisplayUnavailableOverlay \
+    WifiOnlyOverlay \
+    WifiOnlySettingsOverlay \
+    WifiOverlay \
+    WifiOverlayGoogle \
+    unisoc_overlay_colordisplay \
+    unisoc_overlay_core \
+    unisoc_overlay_core_go \
+    unisoc_overlay_core_max_cached_processed_16 \
+    unisoc_overlay_core_navbar \
+    unisoc_overlay_core_pinner_service \
+    unisoc_overlay_core_pinner_service_qogirl6 \
+    unisoc_overlay_core_wifi_display \
+    unisoc_overlay_display_doze \
+    unisoc_overlay_display_thermal_refreshratepolicy \
+    unisoc_overlay_display_vrr \
+    unisoc_overlay_phone \
+    unisoc_overlay_phone_core \
+    unisoc_overlay_phone_hac \
+    unisoc_overlay_power_cpuT606 \
+    unisoc_overlay_power_cpuT616 \
+    unisoc_overlay_power_qogirl6 \
+    unisoc_overlay_uwb_bt_l6 \
+    unisoc_overlay_uwb_bt_m2 \
+    unisoc_overlay_uwb_bt_m3 \
+    unisoc_overlay_uwb_bt_m3le \
+    unisoc_overlay_uwb_bt_m3lite \
+    unisoc_overlay_uwb_bt_m3lite_Integ \
+    unisoc_overlay_uwb_bt_m3lite_Inter \
+    unisoc_res_overlay_colordisplay \
+    unisoc_res_overlay_power_qogirl6 \
+    unisoc_res_overlay_workduration \
     androidx.camera.extensions.impl \
     ai_engine-default.xml \
     android.hardware.biometrics.face-v4.xml \
