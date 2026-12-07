@@ -530,13 +530,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/ai_engine-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ai_engine-default.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/aiserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aiserver.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.camera.provider.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.camera.provider.rc \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.drm-service-lazy.clearkey.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service-lazy.clearkey.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.gatekeeper-service.trusty.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service.trusty.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service.rc \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.health-service.example.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.health-service.example.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.neuralnetworks@aidl-service-armnn-gpu.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks@aidl-service-armnn-gpu.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.security.keymint-service.unisoc.rust.trusty.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.unisoc.rust.trusty.rc \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.sensors-service-multihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors-service-multihal.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.unisoc-thermal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.unisoc-thermal-service.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/android.hardware.usb-service.unisoc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb-service.unisoc.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/autotest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/autotest.rc \
@@ -563,7 +560,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/ir-service-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ir-service-default.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/miface.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miface.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/phasecheckserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/phasecheckserver.rc \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/init/power.stats-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/power.stats-default.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/prplmesh_bmlservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/prplmesh_bmlservice.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/refnotify-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/refnotify-default.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/refnotify.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/refnotify.rc \
@@ -17516,7 +17512,6 @@ PRODUCT_PACKAGES += \
     ai_engine-default.xml \
     android.hardware.biometrics.face-v4.xml \
     android.hardware.camera.provider.xml \
-    android.hardware.health-service.example.xml \
     android.hardware.ir-service.unisoc.xml \
     android.hardware.security.keymint-service.unisoc.rust.trusty.xml \
     android.hardware.unisoc-thermal-service.xml \
@@ -17529,7 +17524,6 @@ PRODUCT_PACKAGES += \
     fingerprint-default.xml \
     hdcp-default.xml \
     ifaa-default.xml \
-    power.stats-default.xml \
     prplmesh_bmlservice_default.xml \
     refnotify-default.xml \
     soter_default.xml \
@@ -17592,17 +17586,13 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.udfpsfingerprint-service \
     android.hardware.bluetooth-service.unisoc \
     android.hardware.camera.provider-service \
-    android.hardware.drm-service-lazy.clearkey \
     android.hardware.gatekeeper-service.nonsecure \
     android.hardware.gatekeeper-service.trusty \
     android.hardware.graphics.composer3-service \
-    android.hardware.health-service.example \
     android.hardware.ir-service.unisoc \
     android.hardware.neuralnetworks-service-xtensa \
-    android.hardware.power.stats-service.example \
     android.hardware.security.keymint-service \
     android.hardware.security.keymint-unisoc.service.trusty \
-    android.hardware.sensors-service.multihal \
     android.hardware.usb-service.unisoc \
     mifaced \
     android.hardware.graphics.allocator-service \
